@@ -7,9 +7,9 @@ Upload these five files to the **root** of `RiseCalhounFRN/calhoun-frn-resources
 
 ## Features
 - Warm burgundy/ivory visual design, responsive layout, original CSS Appalachian hills illustration
-- Eight needs-based shortcuts that filter existing records by keywords
+- Ten needs-based shortcuts, including separate Mental Health, Recovery & Substance Use, and Crisis & Safety options
 - Search, category and service-area filters, reset controls, resource cards, phone and web links
 - Crisis support banner and FRN contact section
 - Accessible labels, keyboard focus styles and reduced-motion support
 
-Needs shortcuts are **keyword filters**, not professionally assessed eligibility matching. Some categories may show few or no resources. Verify providers and eligibility before referrals.
+Mental Health, Recovery & Substance Use, and Crisis & Safety shortcuts use exact directory tags. Other needs shortcuts use keyword matching. Selecting a category clears the previous needs shortcut; search and service area can still narrow results. These are informational filters, not professionally assessed eligibility matching. Verify providers and eligibility before referrals.

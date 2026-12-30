@@ -6,7 +6,8 @@
       "Family & parenting",
       "Food & essentials",
       "Recovery & mental health",
-      "Employment & education"
+      "Employment & education",
+      "Recovery & substance use"
     ],
     "scope": "Local",
     "description": "Family support, food pantry, hygiene and baby supplies, parenting classes, job readiness, WRAP planning and SMART Recovery meetings. Eligibility varies by service.",
@@ -46,7 +47,8 @@
     "name": "Westbrook Health Services",
     "category": [
       "Recovery & mental health",
-      "Healthcare & insurance"
+      "Healthcare & insurance",
+      "Recovery & substance use"
     ],
     "scope": "Regional",
     "description": "Behavioral health, counseling, youth services and substance use treatment serving Calhoun and neighboring counties. Ask about telehealth and available appointments.",
@@ -84,7 +86,8 @@
     "name": "HELP4WV",
     "category": [
       "Recovery & mental health",
-      "Crisis & safety"
+      "Crisis & safety",
+      "Recovery & substance use"
     ],
     "scope": "Statewide",
     "description": "Statewide 24/7 confidential help locating mental health and substance use treatment, including referrals and recovery support.",
